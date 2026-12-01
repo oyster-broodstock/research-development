@@ -1,0 +1,46 @@
+
+
+Software Version	3.16.10
+
+
+
+Experiment File Path:	C:\Users\Public\Documents\Experiments\20261120-mgig-40mm-36C\plate-A-96well.xpt
+Protocol File Path:	C:\Users\Public\Documents\Protocols\resazurin_96well.prt
+
+
+
+Plate Number	Plate 1
+Date	11/20/2026
+Time	6:13:46 PM
+Reader Type:	Synergy HTX
+Reader Serial Number:	25030704
+Reading Type	Reader
+
+Procedure Details
+
+Plate Type	96 WELL PLATE
+Eject plate on completion	
+Read	Fluorescence Endpoint
+	Full Plate
+	Filter Set 1
+	    Excitation: 528/20,  Emission: 590/20
+	    Optics: Top,  Gain: 35
+	Light Source: Tungsten,  Standard Dynamic Range
+	Read Speed: Normal,  Delay: 100 msec,  Measurements/Data Point: 10
+	Read Height: 1 mm
+
+
+
+Actual Temperature:	24.3
+
+Results
+	1	2	3	4	5	6	7	8	9	10	11	12
+A	246	277	217	210	206	222	227	228	262	245	219	0	528/20,590/20
+B	690	465	790	529	422	384	386	607	405	236	208	0	528/20,590/20
+C	1239	1248	1266	648	770	1577	619	673	1099	268	198	1	528/20,590/20
+D	2125	1331	2512	944	1442	1682	1190	1148	1771	309	204	0	528/20,590/20
+E	2765	1223	4295	1156	975	1372	1509	1622	2286	340	207	2	528/20,590/20
+F	3235	1311	4835	1880	1436	1578	1704	2096	1895	350	202	2	528/20,590/20
+G	3142	1458	5146	2107	1477	1824	1692	2461	2026	374	200	2	528/20,590/20
+H	5224	1420	5544	2114	1780	1795	1896	2636	2174	403	250	2	528/20,590/20
+
