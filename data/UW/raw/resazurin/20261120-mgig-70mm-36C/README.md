@@ -10,6 +10,7 @@ Every 30mins, 200uL of resazurin solution was transferred from each cup to an in
 
 NOTE: Plates were read in the same plate reader session as the 40mm plates (`plate-C` = Plate 3, `plate-D` = Plate 4), so the "Experiment File Path" in the plate reader exports refers to `20261120-mgig-40mm-36C\plate-A-96well.xpt`.
 
+NOTE: Shell area measurements were made by hand-drawing an ellipse around each oyster in ImageJ (`images/70mm-morphometrics-ImageJ.jpg`). ImageJ's "Analyze Particles" function could not be used because the oysters and their ID numbers were too close together in the image for the particles to be separated properly.
 ---
 
 ### FILES
@@ -30,6 +31,6 @@ NOTE: Plates were read in the same plate reader session as the 40mm plates (`pla
 
 - `plate-D-96well.txt`: Synergy HTX plate reader export (tab-delimited, CRLF line endings) of fluorescence (Ex: 528/20, Em: 590/20) for `plate-D` (4.0hr samples).
 
-- `sizes-ImageJ.csv`: ImageJ shell measurements for each oyster, indexed by ImageJ ID. Columns: `Area` (mm<sup>2</sup>), `Major` and `Minor` (fitted-ellipse major/minor axis lengths, mm), `Angle` (ellipse angle, degrees).
+- `sizes-ImageJ.csv`: ImageJ shell measurements for each oyster, indexed by ImageJ ID. Measurements are from hand-drawn ellipses (see NOTE above). Columns: `Area` (ellipse area, mm<sup>2</sup>), `Major` and `Minor` (ellipse major/minor axis lengths, mm), `Angle` (ellipse angle, degrees).
 
 - `temps-70mm.csv`: Infrared temperature measurements of each cup. Columns: `plate_ID`, `plate_well`, `timepoint_hr`, `temp_C.measurement` (&deg;C).

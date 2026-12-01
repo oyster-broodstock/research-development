@@ -2,6 +2,8 @@
 
 Images for oysters ~70mm in length exposed to 36C.
 
+NOTE: Shell area measurements were made by hand-drawing an ellipse around each oyster in ImageJ (`images/70mm-morphometrics-ImageJ.jpg`). ImageJ's "Analyze Particles" function could not be used because the oysters and their ID numbers were too close together in the image for the particles to be separated properly.
+
 ---
 
 ### FILES

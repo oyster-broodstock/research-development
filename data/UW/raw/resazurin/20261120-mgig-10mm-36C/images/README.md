@@ -2,6 +2,8 @@
 
 Images for oysters ~10mm in length exposed to 36C.
 
+Shell area measurements were made by using ImageJ's "Analyze Particles" function.
+
 ---
 
 ### FILES
