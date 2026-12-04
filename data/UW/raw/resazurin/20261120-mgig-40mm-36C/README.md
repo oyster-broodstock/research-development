@@ -12,12 +12,13 @@ Every 30mins, 200uL of resazurin solution was transferred from each cup to an in
 
 ### FILES
 
-- `layout-40mm.csv`: Plate layout/metadata. One row per well of `plate-A` and `plate-B` (columns `01`-`10` = oysters 1-10, column `11` = blank, column `12` empty). Rows `A`-`H` of `plate-A` hold the 0.0hr-3.5hr samples; row `A` of `plate-B` holds the 4.0hr samples. Columns:
+- `layout.csv`: Plate layout/metadata. One row per well of `plate-A` and `plate-B` (columns `01`-`10` = oysters 1-10, column `11` = blank, column `12` empty). Rows `A`-`H` of `plate-A` hold the 0.0hr-3.5hr samples; row `A` of `plate-B` holds the 4.0hr samples. Columns:
 
   - `plate_ID`: Plate identifier.
   - `plate_well`: Well position.
   - `is_blank`: `TRUE` if the well is a resazurin-only blank (no oyster).
   - `size_class.group`: Oyster size class.
+  - `treatment.group`: Temperature treatment (`36C`).
   - `sample_ID.group`: Oyster sample ID.
   - `exclude_from_analysis`, `exclude_reason`: Flag and reason for excluding a well from analysis.
   - `width_mm.measurement`, `length_mm.measurement`, `weight_mg.measurement`: Oyster morphometrics (not recorded).

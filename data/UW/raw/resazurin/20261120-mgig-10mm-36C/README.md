@@ -10,12 +10,13 @@ The fluorescence was measured every 30mins using an Synergy HTX plate reader (Ag
 
 ### FILES
 
-- `layout-10mm.csv`: Plate layout/metadata. One row per well of `plate-F` (10 oysters in wells `A01`-`C02`, one blank in `C03`, `C04` empty). Columns:
+- `layout.csv`: Plate layout/metadata. One row per well of `plate-F` (10 oysters in wells `A01`-`C02`, one blank in `C03`, `C04` empty). Columns:
 
   - `plate_ID`: Plate identifier.
   - `plate_well`: Well position.
   - `is_blank`: `TRUE` if the well is a resazurin-only blank (no oyster).
   - `size_class.group`: Oyster size class.
+  - `treatment.group`: Temperature treatment (`36C`).
   - `sample_ID.group`: Oyster sample ID.
   - `exclude_from_analysis`, `exclude_reason`: Flag and reason for excluding a well from analysis.
   - `width_mm.measurement`, `length_mm.measurement`, `weight_mg.measurement`: Oyster morphometrics (not recorded).

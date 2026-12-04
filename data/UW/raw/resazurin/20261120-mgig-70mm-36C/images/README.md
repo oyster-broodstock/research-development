@@ -10,4 +10,4 @@ NOTE: Shell area measurements were made by hand-drawing an ellipse around each o
 
 - `70mm-morphometrics.jpeg`: Photo of oysters used for ImageJ shell measurements.
 
-- `70mm-morphometrics-ImageJ.jpg`: Same photo, annotated with ImageJ measurement outlines and IDs (IDs correspond to `imageJ_ID` in `../layout-70mm.csv` and the row IDs in `../sizes-ImageJ.csv`).
+- `70mm-morphometrics-ImageJ.jpg`: Same photo, annotated with ImageJ measurement outlines and IDs (IDs correspond to `imageJ_ID` in `../layout.csv` and the row IDs in `../sizes-ImageJ.csv`).
