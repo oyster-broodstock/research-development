@@ -1,0 +1,11 @@
+trace_id,treatment_group,AUC,n_timepoints,metric
+1,36c,0.06970415580356093,9,metabolism_per_area_mm2_measurement
+10,36c,0.0014729694333922103,9,metabolism_per_area_mm2_measurement
+2,36c,0.0169423704967607,9,metabolism_per_area_mm2_measurement
+3,36c,0.07606915928678792,9,metabolism_per_area_mm2_measurement
+4,36c,0.03388293003533409,9,metabolism_per_area_mm2_measurement
+5,36c,0.03266979229050719,9,metabolism_per_area_mm2_measurement
+6,36c,0.018461033858084917,9,metabolism_per_area_mm2_measurement
+7,36c,0.022124067156949746,9,metabolism_per_area_mm2_measurement
+8,36c,0.028138093020238213,9,metabolism_per_area_mm2_measurement
+9,36c,0.03165508094309607,9,metabolism_per_area_mm2_measurement
