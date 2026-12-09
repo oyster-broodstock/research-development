@@ -1,0 +1,42 @@
+
+
+Software Version	3.17.17
+
+
+
+Experiment File Path:	C:\Users\Samb\Documents\GitHub\oyster-broodstock\research-development\data\UW\raw\resazurin\20261208-mgig-10mm-12_well-36C_acute\Experiment2.xpt
+Protocol File Path:	C:\Users\Public\Documents\Protocols\resazurin_12well.prt
+
+
+
+Plate Number	Plate 23
+Date	12/8/2026
+Time	14:40:30
+Reader Type:	Synergy HTX
+Reader Serial Number:	25030704
+Reading Type	Reader
+
+Procedure Details
+
+Plate Type	12 WELL PLATE
+Eject plate on completion	
+Plate Out/In	
+Read	Fluorescence Endpoint
+	Full Plate
+	Filter Set 1
+	    Excitation: 528/20,  Emission: 590/20
+	    Optics: Top,  Gain: 35
+	Light Source: Tungsten,  Standard Dynamic Range
+	Read Speed: Normal,  Delay: 100 msec,  Measurements/Data Point: 10
+	Read Height: 4.5 mm
+
+
+
+Actual Temperature:	24.5
+
+Results
+	1	2	3	4
+A	866	1797	833	1186	528/20,590/20
+B	1137	2971	882	945	528/20,590/20
+C	1112	1332	1190	257	528/20,590/20
+
