@@ -2,7 +2,7 @@
 
 # DESCRIPTION
 
-Twenty five _M.gigas_ oysters, ~10mm in length, were selected and submerged in 4mL of resazurin working solution in 12-well plates. The working solution was pre-heated to 36<sup>o</sup>C. Plates were incubated at 36<sup>o</sup>C for a total of 4hrs.
+Twenty five _M.gigas_ oysters, ~10mm in length, were selected and submerged in 4mL of resazurin working solution in 12-well plates. The working solution was pre-heated to 36<sup>o</sup>C. Plates were incubated at 36<sup>o</sup>C for a total of 4hrs. After the 4hr incubation, plates were left at room temperature and measured at ~48hrs.
 
 The temperature of a dedicated well was measured with an infrared temperature "gun" every 30mins.
 
