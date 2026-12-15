@@ -16,4 +16,6 @@ Knitting an `.Rmd` also produces a GitHub-readable `.md` report and a `<name>_fi
 
 - `02.00-resazurin-lifestage-comparisons.Rmd`: Runs the three `01.00` analyses together and compares size classes (life stages): 10mm vs 40mm vs 70mm. Includes Welch and log-AUC sensitivity analyses and a Conclusions section.
 
+- `03.00-resazurin-20261208-mgig-10mm-volume-comparison.Rmd`: Compares ~10mm oysters held in 10mL (6-well plates) vs 4mL (12-well plates) of resazurin: oyster size, effect of assay volume, and evidence for the linear range of fluorescence (data: `../data/UW/raw/resazurin/20261208-mgig-10mm-6_well-36C_acute/` and `../data/UW/raw/resazurin/20261208-mgig-10mm-12_well-36C_acute/`).
+
 - `*.md`, `*_files/`: Knitted reports and their figures (generated; re-knit the `.Rmd` to update).
