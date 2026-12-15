@@ -13,3 +13,31 @@ This was performed in tandem with a set (n=25) of similarly sized _M.gigas_ oyst
 1. Attempt to determine the linear range of resazurin (resorufin) fluorescence.
 
 2. Assess impact of oyster/volume ratio on ability to detect resazurin (resorufin) fluorescence.
+
+---
+
+# FILES
+
+- `Experiment2.xpt`: Plate reader experiment file (binary) containing all plate reads for this experiment. Source of the `plate-*.txt` exports.
+
+- `layout.csv`: Plate layout/metadata. One row per well. `plate-G` (oysters 26 - 36) and `plate-C` (oysters 37 - 47) each have 11 oysters (wells `A01`-`C03`) and one blank (`C04`). `plate-S` has oysters 48 - 50 (wells `A01`-`A03`) and nine blanks (`A04`-`C04`). Columns:
+
+  - `plate_ID`: Plate identifier.
+  - `plate_well`: Well position.
+  - `timepoint_hr`: Empty; each layout applies to all timepoints (timepoints are in the `plate-*.txt` file names).
+  - `is_blank`: `TRUE` if the well is a resazurin-only blank (no oyster).
+  - `size_class.group`: Oyster size class.
+  - `treatment.group`: Temperature treatment (`36C`).
+  - `sample_ID.group`: Oyster sample ID. Matches the handwritten numbers in `images/20261208-oysters.jpg`.
+  - `exclude_from_analysis`, `exclude_reason`: Flag and reason for excluding a well from analysis.
+  - `width_mm.measurement`, `length_mm.measurement`, `weight_mg.measurement`: Oyster morphometrics (not recorded).
+  - `area_mm2.measurement`: Shell area (mm<sup>2</sup>) from `../20261208-mgig-10mm-6_well-36C_acute/sizes-area-ImageJ.csv`.
+  - `imageJ_ID`: Oyster ID in `../20261208-mgig-10mm-6_well-36C_acute/sizes-area-ImageJ.csv` and `../20261208-mgig-10mm-6_well-36C_acute/images/20261208-oysters-ImageJ.jpg`. ImageJ numbering is independent of `sample_ID.group`.
+
+- `plate-C-T0.0.txt` - `plate-C-T4.0.txt`, `plate-C-T48.0.txt`: Synergy HTX plate reader exports (tab-delimited) of fluorescence (Ex: 528/20, Em: 590/20) for `plate-C` at each 30min timepoint (0.0hr to 4.0hr) and at ~48hrs. File name suffix is the nominal timepoint in hours; the actual read date/time is in each file.
+
+- `plate-G-T0.0.txt` - `plate-G-T4.0.txt`, `plate-G-T48.0.txt`: Synergy HTX plate reader exports (tab-delimited) of fluorescence (Ex: 528/20, Em: 590/20) for `plate-G` at each 30min timepoint (0.0hr to 4.0hr) and at ~48hrs. File name suffix is the nominal timepoint in hours; the actual read date/time is in each file.
+
+- `plate-S-T0.0.txt` - `plate-S-T4.0.txt`, `plate-S-T48.0.txt`: Synergy HTX plate reader exports (tab-delimited) of fluorescence (Ex: 528/20, Em: 590/20) for `plate-S` at each 30min timepoint (0.0hr to 4.0hr) and at ~48hrs. File name suffix is the nominal timepoint in hours; the actual read date/time is in each file.
+
+- `temps.csv`: Infrared temperature measurements of the resazurin-only blank well `C04` of each plate at each timepoint. The 2.5hr temperatures were not recorded. Columns: `plate_ID`, `plate_well`, `timepoint_hr`, `temp_C.measurement` (&deg;C).
