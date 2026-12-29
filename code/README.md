@@ -18,4 +18,6 @@ Knitting an `.Rmd` also produces a GitHub-readable `.md` report and a `<name>_fi
 
 - `03.00-resazurin-20261208-mgig-10mm-volume-comparison.Rmd`: Compares ~10mm oysters held in 10mL (6-well plates) vs 4mL (12-well plates) of resazurin: oyster size, effect of assay volume, and evidence for the linear range of fluorescence (data: `../data/UW/raw/resazurin/20261208-mgig-10mm-6_well-36C_acute/` and `../data/UW/raw/resazurin/20261208-mgig-10mm-12_well-36C_acute/`).
 
+- `04.00-resorufin-20261223-std_curve.Rmd`: Resorufin standard curve (0-500µM in resazurin working stock, 96-well plate, gain 35): replicate CVs, linearity, calibration model (power model) for converting RFU to µM, and detection limit (data: `../data/UW/raw/resazurin/20261223-resorufin-std_curve/`).
+
 - `*.md`, `*_files/`: Knitted reports and their figures (generated; re-knit the `.Rmd` to update).
